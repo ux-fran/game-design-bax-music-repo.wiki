@@ -28,4 +28,4 @@ This project is just one part of my Blender journey! For an overview of all my B
 
 ---
 
-Thank you for visiting the Darius Sculpt wiki! 🎨✨
+Thank you for visiting the Game Design for Bax Music wiki! 🎨✨
